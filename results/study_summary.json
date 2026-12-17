@@ -1,0 +1,26 @@
+{
+  "source_rows": 545751,
+  "eligible_rows": 469117,
+  "champion": "Logistic regression",
+  "calibration_cohort_average_precision": {
+    "Logistic regression": 0.019447711641120184,
+    "Gradient boosting": 0.0173511161095911
+  },
+  "cohorts": {
+    "train_2010_2012": {
+      "n": 119665,
+      "events": 859,
+      "rate": 0.007178372957840638
+    },
+    "calibration_2015": {
+      "n": 54240,
+      "events": 332,
+      "rate": 0.00612094395280236
+    },
+    "holdout_2018_2019": {
+      "n": 92456,
+      "events": 655,
+      "rate": 0.0070844509820887774
+    }
+  }
+}
